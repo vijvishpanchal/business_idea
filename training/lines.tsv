@@ -1,0 +1,32 @@
+# intent + English + Kannada + Hindi (tabs). Braces mark protected fields.
+intro	Hello! I’m testing an idea in {town}.	ನಮಸ್ಕಾರ! {town} ಪಟ್ಟಣದಲ್ಲಿ ಹೊಸ ಪ್ರಯತ್ನ ಮಾಡುತ್ತಿದ್ದೇನೆ.	नमस्ते! मैं {town} में एक नया काम शुरू करने की सोच रही हूँ।
+intro	Can I get your opinion on a new product for {town}?	{town} ಪಟ್ಟಣದಲ್ಲಿ ಹೊಸ ಉತ್ಪನ್ನದ ಬಗ್ಗೆ ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಕೇಳಬಹುದೇ?	{town} में एक नए उत्पाद पर आपकी राय मिलेगी?
+intro	Hello from {town}! May I ask a quick question?	{town} ಕಡೆಯಿಂದ ನಮಸ್ಕಾರ! ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಬಹುದೇ?	{town} से नमस्ते! एक छोटा सा सवाल पूछूँ?
+offer	I’m considering {item} at {price} per pack.	ನಾನು {item} ಮಾರಲು ಯೋಚಿಸುತ್ತಿದ್ದೇನೆ. ಒಂದು ಪ್ಯಾಕೆಟ್‌ಗೆ {price}.	मेरा विचार है कि {item} का एक पैकेट {price} में बेचूँ।
+offer	My idea is to sell {item} for {price} a pack.	ನನ್ನ ಯೋಜನೆ ಹೀಗಿದೆ. {item} ಒಂದು ಪ್ಯಾಕೆಟ್‌ಗೆ {price}.	मेरा सुझाव है कि {item} का दाम {price} प्रति पैकेट रखूँ।
+offer	The product is {item}. I have {price} per pack in mind.	ಉತ್ಪನ್ನದ ಹೆಸರು {item}. ಪ್ರತಿ ಪ್ಯಾಕೆಟ್‌ಗೆ {price} ಎಂದು ಅಂದಾಜಿಸಿದ್ದೇನೆ.	उत्पाद का नाम {item} है। एक पैकेट की कीमत {price} सोची है।
+buyer	Would you buy at this price? How many packs would you want?	ಈ ಬೆಲೆಗೆ ಕೊಳ್ಳುತ್ತೀರಾ? ಎಷ್ಟು ಪ್ಯಾಕೆಟ್ ಬೇಕು?	क्या आप इस दाम पर खरीदेंगे? कितने पैकेट चाहेंगे?
+buyer	Does that price work for you? If so, how many packs?	ಈ ಬೆಲೆ ನಿಮಗೆ ಸರಿಹೊಂದುತ್ತದೆಯೇ? ಹಾಗಿದ್ದರೆ ಎಷ್ಟು ಪ್ಯಾಕೆಟ್ ಬೇಕು?	क्या यह दाम ठीक है? अगर हाँ, तो कितने पैकेट लेंगे?
+buyer	How many packs might you buy at that price? Zero is fine too.	ಈ ಬೆಲೆಗೆ ಎಷ್ಟು ಪ್ಯಾಕೆಟ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತೀರಿ? ಬೇಡ ಎಂದರೂ ಪರವಾಗಿಲ್ಲ.	इस दाम पर आप कितने पैकेट लेंगे? मना भी कर सकते हैं।
+shop	What price would your customers accept? What margin would you need?	ನಿಮ್ಮ ಗ್ರಾಹಕರಿಗೆ ಯಾವ ಬೆಲೆ ಸೂಕ್ತ? ನಿಮಗೆ ಎಷ್ಟು ಲಾಭ ಬೇಕು?	आपके ग्राहकों के लिए क्या दाम सही रहेगा? आपको कितना मार्जिन चाहिए?
+shop	Which similar packs sell in your shop, and what do they cost?	ನಿಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ ಇದೇ ರೀತಿಯ ಯಾವ ಪ್ಯಾಕೆಟ್‌ಗಳು ಮಾರಾಟವಾಗುತ್ತವೆ? ಅವುಗಳ ಬೆಲೆ ಎಷ್ಟು?	आपकी दुकान पर ऐसे कौन से पैकेट बिकते हैं और किस दाम पर?
+shop	What pack size sells well in your shop? What price would you pay me?	ನಿಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ ಯಾವ ಗಾತ್ರದ ಪ್ಯಾಕೆಟ್ ಹೆಚ್ಚು ಮಾರಾಟವಾಗುತ್ತದೆ? ನೀವು ನನಗೆ ಎಷ್ಟು ಕೊಡಬಹುದು?	आपकी दुकान में किस आकार के पैकेट की माँग है? आप मुझे कितना दे सकेंगे?
+disclose	I’m only checking interest. No order or payment is needed.	ಇದು ಆಸಕ್ತಿ ತಿಳಿಯಲು ಮಾತ್ರ. ಆರ್ಡರ್ ಅಥವಾ ಹಣ ಬೇಡ.	अभी सिर्फ़ राय चाहिए। ऑर्डर या पैसे की ज़रूरत नहीं है।
+disclose	This is a survey only. Please don’t send money or place an order.	ಇದು ಸಮೀಕ್ಷೆ ಮಾತ್ರ. ಹಣ ಕಳುಹಿಸಬೇಡಿ, ಆರ್ಡರ್ ಮಾಡಬೇಡಿ.	यह सिर्फ़ सर्वे है। कृपया पैसे न भेजें और ऑर्डर न दें।
+disclose	Feedback only, please. I’m not taking orders or payments yet.	ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಮಾತ್ರ ಬೇಕು. ಈಗ ಆರ್ಡರ್ ಅಥವಾ ಹಣ ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ.	अभी केवल आपकी राय चाहिए। मैं फ़िलहाल ऑर्डर या भुगतान नहीं ले रही हूँ।
+mentor	I’m planning my first batch of {item} in {town}.	{town} ಪಟ್ಟಣದಲ್ಲಿ ಮೊದಲ ಬಾರಿಗೆ {item} ತಯಾರಿಸಲು ಯೋಚಿಸುತ್ತಿದ್ದೇನೆ.	मैं {town} में पहली बार {item} बनाने की योजना पर काम कर रही हूँ।
+mentor	Can you review my plan for {item} in {town}?	{town} ಪಟ್ಟಣದಲ್ಲಿ {item} ಮಾರುವ ನನ್ನ ಯೋಜನೆ ಪರಿಶೀಲಿಸುವಿರಾ?	क्या आप {town} में {item} बेचने की मेरी योजना देख सकते हैं?
+mentor	I’d value your advice on starting a small {item} business in {town}.	{town} ಪಟ್ಟಣದಲ್ಲಿ {item} ವ್ಯಾಪಾರ ಆರಂಭಿಸಲು ನಿಮ್ಮ ಸಲಹೆ ಬೇಕು.	मुझे {town} में {item} का छोटा कारोबार शुरू करने पर सलाह चाहिए।
+numbers	Making {qty} packs would cost {outlay}. My target price is {price} each.	{qty} ಪ್ಯಾಕೆಟ್‌ಗೆ ಒಟ್ಟು ವೆಚ್ಚ {outlay}. ಪ್ರತಿ ಪ್ಯಾಕೆಟ್ ಬೆಲೆ {price}.	{qty} पैकेट बनाने में {outlay} लगेंगे। बिक्री का दाम {price} प्रति पैकेट है।
+numbers	At {price} per pack, I plan to make {qty} packs for {outlay} in total.	ಒಂದು ಪ್ಯಾಕೆಟ್‌ಗೆ {price} ಎಂದುಕೊಂಡಿದ್ದೇನೆ. {qty} ಪ್ಯಾಕೆಟ್ ತಯಾರಿಸಲು ಒಟ್ಟು {outlay} ಬೇಕು.	प्रति पैकेट {price} का दाम सोचा है। {qty} पैकेट पर कुल {outlay} लगेंगे।
+numbers	My estimate is {outlay} for {qty} packs. I would charge {price} per pack.	{qty} ಪ್ಯಾಕೆಟ್‌ಗಳ ವೆಚ್ಚ {outlay} ಆಗಬಹುದು. ಒಂದು ಪ್ಯಾಕೆಟ್‌ಗೆ {price} ಪಡೆಯುವ ಯೋಚನೆ ಇದೆ.	{qty} पैकेट की लागत लगभग {outlay} है। एक पैकेट की कीमत {price} होगी।
+low	People have expressed interest in {yes} packs. How could I test demand for the remaining {gap} I need to cover costs?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ವೆಚ್ಚ ಸರಿದೂಗಲು ಇನ್ನೂ {gap} ಬೇಕು. ಬೇಡಿಕೆ ಹೇಗೆ ಪರಿಶೀಲಿಸಲಿ?	{yes} पैकेट में लोगों ने रुचि दिखाई है। खर्च निकालने के लिए और {gap} की माँग कैसे जाँचूँ?
+low	I have interest in {yes} packs, still {gap} short of covering costs. Which costs could I reduce?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ವೆಚ್ಚ ಸರಿದೂಗಲು ಇನ್ನೂ {gap} ಕಡಿಮೆ. ಯಾವ ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಬಹುದು?	{yes} पैकेट में रुचि है। लागत निकालने के लिए और {gap} चाहिए। कौन सा खर्च कम करूँ?
+low	Interest covers {yes} packs. I need {gap} more to break even. Who could help me check the price?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ಖರ್ಚು ಸರಿದೂಗಲು ಇನ್ನೂ {gap} ಬೇಕು. ಬೆಲೆ ಪರಿಶೀಲಿಸಲು ಯಾರು ಸಹಾಯ ಮಾಡಬಹುದು?	{yes} पैकेट में रुचि है। खर्च निकालने के लिए {gap} और चाहिए। दाम जाँचने में कौन मदद करेगा?
+ready	Interest is at {yes} packs. How should I confirm quantities before buying supplies?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ಸಾಮಗ್ರಿ ಖರೀದಿಸುವ ಮೊದಲು ಪ್ರಮಾಣವನ್ನು ಹೇಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲಿ?	{yes} पैकेट में रुचि है। सामान खरीदने से पहले संख्या की पुष्टि कैसे करूँ?
+ready	People are interested in {yes} packs. Which hidden costs should I check first?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ಮೊದಲು ಯಾವ ಹೆಚ್ಚುವರಿ ಖರ್ಚು ಪರಿಶೀಲಿಸಲಿ?	{yes} पैकेट में रुचि है। कौन से छिपे खर्च पहले जाँचूँ?
+ready	I have interest in {yes} packs. How can I account for cancellations?	{yes} ಪ್ಯಾಕೆಟ್‌ಗಳಿಗೆ ಆಸಕ್ತಿ ಇದೆ. ರದ್ದಾಗುವ ಸಾಧ್ಯತೆಯನ್ನು ಲೆಕ್ಕದಲ್ಲಿ ಹೇಗೆ ಸೇರಿಸಲಿ?	{yes} पैकेट में रुचि है। रद्द होने का जोखिम कैसे जोड़ूँ?
+loss	Even a sellout leaves a gap of {short}. Which cost should I revisit first?	ಎಲ್ಲವೂ ಮಾರಾಟವಾದರೂ {short} ಕೊರತೆ ಇದೆ. ಮೊದಲು ಯಾವ ವೆಚ್ಚ ಪರಿಶೀಲಿಸಲಿ?	सब बिकने पर भी {short} कम पड़ेंगे। पहले किस खर्च को जाँचूँ?
+loss	The batch would lose {short} even at full sales. How can I test a different price?	ಎಲ್ಲವೂ ಮಾರಾಟವಾದರೂ {short} ನಷ್ಟ. ಬೇರೆ ಬೆಲೆ ಹೇಗೆ ಪರೀಕ್ಷಿಸಲಿ?	सब बिकने पर भी {short} का नुकसान है। दूसरे दाम की जाँच कैसे करूँ?
+budget	This plan exceeds my spending limit by {over}. Can we review a smaller batch?	ನನ್ನ ಮಿತಿಗಿಂತ {over} ಹೆಚ್ಚಾಗಿದೆ. ಕಡಿಮೆ ಪ್ರಮಾಣದಲ್ಲಿ ತಯಾರಿಸುವ ಬಗ್ಗೆ ಚರ್ಚಿಸಬಹುದೇ?	खर्च मेरी सीमा से {over} ज़्यादा है। क्या हम कम मात्रा पर विचार करें?
+budget	I’m {over} over budget. Which upfront expense could wait?	ನನ್ನ ಬಜೆಟ್‌ಗಿಂತ {over} ಹೆಚ್ಚು ಬೇಕು. ಯಾವ ಖರ್ಚನ್ನು ಮುಂದೂಡಬಹುದು?	मुझे बजट से {over} ज़्यादा चाहिए। किस खर्च को टाल सकती हूँ?
