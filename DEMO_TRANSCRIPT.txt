@@ -1,0 +1,37 @@
+0:00:00.00   Should a first-time founder make 30 packs if buyers have shown interest in only 18?
+0:00:06.45   Meet Asha, a fictional founder in Yadgir. She has ₹10,000 and wants to sell ragi chakli.
+0:00:14.23   Without a mentor, how can she check demand before she spends her savings?
+0:00:19.83   UdyamMitra AI lets Asha work in Kannada. She can type or use speech on a supported device.
+0:00:27.81   She starts with a product, her town and the most she is willing to spend.
+0:00:32.98   The calculator works in her language. Let’s switch to English to walk through the numbers.
+0:00:39.37   These are sample estimates. She expects to make 30 packs and charge ₹50 each.
+0:00:46.27   Each pack costs ₹30 to make, including ingredients, packaging and her time.
+0:00:52.89   Another ₹300 covers fixed expenses for this batch. She needs ₹1,200 before the first sale.
+0:01:01.25   To recover that amount she must sell 24 packs. What if a shop offers only ₹35 per pack?
+0:01:08.74   Now even selling every pack leaves a ₹150 loss. She can spot the problem before buying ingredients.
+0:01:16.80   Back at ₹50, the plan depends on finding enough buyers. Let’s test it.
+0:01:23.34   First, she chooses the people she wants to ask. We’ll start with neighbours.
+0:01:29.01   She taps Generate in Kannada. A small neural language model runs directly on the device.
+0:01:35.56   The draft asks how many packs they might buy at ₹50. It makes clear that no payment is due.
+0:01:42.51   The app checks each generated segment against approved wording. The calculator supplies the figures.
+0:01:49.56   Here’s an English version of that request. Each draft is editable.
+0:01:54.61   The message welcomes a zero. A polite compliment can easily be mistaken for a sale.
+0:02:00.84   For a shopkeeper, Asha needs a different question.
+0:02:05.24   This draft asks which similar products sell and what they cost. Asha chooses what to share.
+0:02:11.65   The app never contacts anyone for her. She brings the replies back to the planner.
+0:02:17.73   She only needs the total number of packs people mentioned. No customer names or phone numbers.
+0:02:25.05   For this example, interest adds up to 18 packs. Even if everyone pays, the batch loses ₹300.
+0:02:33.13   She needs six more sales to recover her costs. Now she has a specific question for a mentor.
+0:02:41.32   The draft includes the batch cost and the gap. It asks who could help check the price.
+0:02:47.46   But Asha has another option. What if she makes only the quantity people mentioned?
+0:02:53.25   The smaller batch needs ₹840 upfront. That puts ₹360 less of her money at risk.
+0:03:01.93   If all 18 packs sell, she has ₹60 left after the costs she entered.
+0:03:08.00   Look at the downside. If interest drops by just two packs, she loses ₹40.
+0:03:14.91   The next step is to confirm quantities and check missing costs before she spends.
+0:03:22.11   With the revised numbers, the mentor note now asks how to confirm demand before buying supplies.
+0:03:28.92   She can draft the same request in Hindi, too.
+0:03:33.93   The language changes while the costs stay the same. The model works without a cloud account.
+0:03:41.21   The links lead to food registration, business support and mentorship resources. Eligibility stays with the relevant authority.
+0:03:49.92   Asha downloads her plan. It includes a question about cancellations, ready for a mentor to review.
+0:03:57.59   The figures are illustrative. The next test is whether founders can explain this trade-off without assistance.
+0:04:04.87   For Asha, the answer is to confirm demand first. Two missing sales can change her decision.
